@@ -8,8 +8,6 @@ async function main() {
         const songsPath = path.join(__dirname, '../songs.json');
         const songs = JSON.parse(fs.readFileSync(songsPath, 'utf-8'));
         
-        // Regra de seleção: Altere o índice [0] para escolher outra música do JSON
-        // Dica: Você pode usar Math.floor(Math.random() * songs.length) para ser aleatório
         const song = songs[0]; 
         
         const coverPath = path.join(__dirname, '../', song.cover);
@@ -19,17 +17,14 @@ async function main() {
             return;
         }
 
-        // 1. Converter a Imagem física para String Base64 Data URI
         const ext = path.extname(coverPath).toLowerCase();
         const mimeType = ext === '.png' ? 'image/png' : 'image/jpeg';
         const coverBuffer = fs.readFileSync(coverPath);
         const coverBase64 = `data:${mimeType};base64,${coverBuffer.toString('base64')}`;
 
         console.log(`🎨 Analisando espectro de cores da imagem de "${song.title}"...`);
-        // 2. Chamar o extrator de paleta de cores
         const colors = await getColors(coverPath);
 
-        // 3. Gerar a string final do template estruturado
         const svgContent = generateSVG({
             title: song.title,
             artist: song.artist,
@@ -39,7 +34,6 @@ async function main() {
             tertiaryColor: colors[2]
         });
 
-        // 4. Salvar na pasta /assets/
         const outputPath = path.join(__dirname, '../assets/music-box.svg');
         const outputDir = path.dirname(outputPath);
 
