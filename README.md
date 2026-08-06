@@ -11,18 +11,14 @@
 </div>
 
 
-<div style="text-align: center;">
-    <p align="center">
-        <h1 style="
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 28px;
-            font-weight: 700;
-            color: #6785E0;
-            text-align: center;
-            ">
-    Niche Browser Guy
-</h1>
-    </p>
+<div style="font-family: 'IBM Plex Mono', monospace;
+    font-size: 28px;
+    font-weight: 700;
+    color: #6785E0;
+    text-align: center;">
+        <h1>
+            Niche Browser Guy
+        </h1>
 </div>
 
 <div align="center"> 
