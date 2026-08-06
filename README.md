@@ -11,15 +11,7 @@
 </div>
 
 
-<div style="font-family: 'IBM Plex Mono', monospace;
-    font-size: 28px;
-    font-weight: 700;
-    color: #6785E0;
-    text-align: center;">
-        <h1>
-            Niche Browser Guy
-        </h1>
-</div>
+
 
 <div align="center"> 
     <h3> I really like C, C++ and Python, but GNU/Linux is life</h3>
