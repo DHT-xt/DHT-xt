@@ -14,8 +14,8 @@
 
 
 <div align="center"> 
-    <h3> I really like C, C++ and Python, but GNU/Linux is life</h3>
-    <p> (yeah, i know one is a language and the other an OS, but u get it)</p>
+    <h3> PYTHOOOOOOOOOOOOOOOOOOOOOOOOOON</h3>
+    <p> I love Rachmaninoff</p>
 </div>
  
 ##
