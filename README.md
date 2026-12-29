@@ -14,7 +14,7 @@
 
 
 <div align="center"> 
-    <h3> PYTHOOOOOOOOOOOOOOOOOOOOOOOOOON</h3>
+    <h3> EULER</h3>
     <p> I love Rachmaninoff</p>
 </div>
  
